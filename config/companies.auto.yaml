@@ -8,6 +8,9 @@ companies:
 - name: 1Password
   ats: ashby
   slug: 1password
+- name: A Place for Mom
+  ats: ashby
+  slug: a-place-for-mom
 - name: a3c41b8b71eff8c4
   ats: greenhouse
   slug: a3c41b8b71eff8c4
@@ -17,6 +20,9 @@ companies:
 - name: Addepar
   ats: greenhouse
   slug: addepar1
+- name: Adyen
+  ats: greenhouse
+  slug: adyen
 - name: Afresh
   ats: greenhouse
   slug: afresh
@@ -38,6 +44,9 @@ companies:
 - name: arenanet
   ats: ashby
   slug: arenanet
+- name: ascertain
+  ats: ashby
+  slug: ascertain
 - name: "AssetWatch\xAE"
   ats: greenhouse
   slug: assetwatch
@@ -59,12 +68,18 @@ companies:
 - name: Automox
   ats: greenhouse
   slug: automox
+- name: Ava Labs
+  ats: ashby
+  slug: ava-labs
 - name: Axios
   ats: greenhouse
   slug: axios
 - name: Axle
   ats: greenhouse
   slug: axle
+- name: Axon
+  ats: greenhouse
+  slug: axontalentcommunity
 - name: Baton
   ats: greenhouse
   slug: baton
@@ -104,6 +119,9 @@ companies:
 - name: Care Access
   ats: greenhouse
   slug: careaccess
+- name: Celonis
+  ats: greenhouse
+  slug: celonis
 - name: Censys
   ats: greenhouse
   slug: censys
@@ -131,12 +149,21 @@ companies:
 - name: Clover Health
   ats: greenhouse
   slug: cloverhealth
+- name: Clubhouse
+  ats: ashby
+  slug: clubhouse
 - name: Cohere Health
   ats: greenhouse
   slug: coherehealth
 - name: Concurrence
   ats: ashby
   slug: concurrence
+- name: ConductorOne
+  ats: ashby
+  slug: c1
+- name: Continual Research
+  ats: ashby
+  slug: continualresearch
 - name: Corridor
   ats: ashby
   slug: corridor-advisors
@@ -158,6 +185,9 @@ companies:
 - name: Descript
   ats: greenhouse
   slug: descript
+- name: Dirac, Inc.
+  ats: greenhouse
+  slug: diracinc
 - name: DoorDash
   ats: greenhouse
   slug: doordashusa
@@ -179,15 +209,15 @@ companies:
 - name: Elorian AI
   ats: ashby
   slug: elorian-ai-inc
+- name: Energy Solutions - USA
+  ats: greenhouse
+  slug: energysolutions
 - name: Engine
   ats: greenhouse
   slug: engine
 - name: Eulerity
   ats: greenhouse
   slug: eulerity
-- name: Example Corp
-  ats: greenhouse
-  slug: examplecorpsandbox
 - name: expensify
   ats: ashby
   slug: expensify
@@ -233,9 +263,6 @@ companies:
 - name: GameChanger
   ats: ashby
   slug: gamechanger
-- name: Gametime
-  ats: greenhouse
-  slug: gametimeunited
 - name: Garner Health
   ats: greenhouse
   slug: garnerhealth
@@ -260,21 +287,42 @@ companies:
 - name: GitLab
   ats: greenhouse
   slug: gitlab
+- name: GovDash
+  ats: ashby
+  slug: govdash
+- name: GovEagle
+  ats: ashby
+  slug: goveagle
 - name: Grafana Labs
   ats: greenhouse
   slug: grafanalabs
+- name: Granted
+  ats: ashby
+  slug: granted
+- name: Gravie
+  ats: ashby
+  slug: gravie
 - name: great-gray-group
   ats: lever
   slug: great-gray-group
+- name: GridUnity
+  ats: ashby
+  slug: gridunity
 - name: GRVTY
   ats: greenhouse
   slug: grvty
+- name: Handshake
+  ats: ashby
+  slug: handshake
 - name: Happy Money
   ats: greenhouse
   slug: happymoney
 - name: Hatch
   ats: greenhouse
   slug: hatchcareers
+- name: Headway
+  ats: ashby
+  slug: headway
 - name: Hebbia
   ats: ashby
   slug: hebbia-ai
@@ -287,6 +335,9 @@ companies:
 - name: Horizon3
   ats: ashby
   slug: horizon3ai
+- name: Humata Health, Inc
+  ats: ashby
+  slug: humatahealth
 - name: Hypori
   ats: greenhouse
   slug: hypori
@@ -296,9 +347,6 @@ companies:
 - name: inclined
   ats: ashby
   slug: inclined
-- name: Infera
-  ats: ashby
-  slug: infera
 - name: infisical
   ats: ashby
   slug: infisical
@@ -308,9 +356,18 @@ companies:
 - name: Inversion
   ats: greenhouse
   slug: inversionspace
+- name: IRIS
+  ats: ashby
+  slug: irissoftwaregroup
 - name: jbs-dev
   ats: ashby
   slug: jbs-dev
+- name: jobgether
+  ats: lever
+  slug: jobgether
+- name: Joyful Health
+  ats: ashby
+  slug: joyfulhealth
 - name: Judi Health
   ats: greenhouse
   slug: judihealth
@@ -323,6 +380,9 @@ companies:
 - name: Ketryx
   ats: greenhouse
   slug: ketryx
+- name: Kira
+  ats: ashby
+  slug: kira
 - name: Klaviyo Campus
   ats: greenhouse
   slug: klaviyocampus
@@ -332,21 +392,24 @@ companies:
 - name: kovo
   ats: ashby
   slug: kovo
+- name: Kraken
+  ats: ashby
+  slug: krakentech
 - name: Lantern
   ats: greenhouse
   slug: employerdirecthealthcare
 - name: LatchBio
   ats: ashby
   slug: latchbio
-- name: Lazarus
-  ats: greenhouse
-  slug: lazarusenterprises
 - name: Lendbuzz
   ats: lever
   slug: lendbuzz
 - name: LendingTree
   ats: greenhouse
   slug: lendingtree
+- name: LeoLabs, Inc.
+  ats: greenhouse
+  slug: leolabsinc
 - name: Lithic
   ats: greenhouse
   slug: lithic
@@ -365,9 +428,15 @@ companies:
 - name: Lumos
   ats: ashby
   slug: lumos
+- name: Mach Industries
+  ats: greenhouse
+  slug: machindustries
 - name: Mashura LLC
   ats: greenhouse
   slug: mashurallc
+- name: Mercor
+  ats: ashby
+  slug: mercor
 - name: Merge API Integration Sandbox
   ats: greenhouse
   slug: mergeapiintegrationsandbox
@@ -377,6 +446,9 @@ companies:
 - name: Microsoft AI
   ats: greenhouse
   slug: microsoftcorporation
+- name: Mitratech
+  ats: greenhouse
+  slug: mitratech
 - name: Mixpanel
   ats: greenhouse
   slug: mixpanel
@@ -401,6 +473,9 @@ companies:
 - name: Natera
   ats: greenhouse
   slug: natera
+- name: Nava PBC
+  ats: greenhouse
+  slug: navapbc
 - name: nerdwallet
   ats: ashby
   slug: nerdwallet
@@ -410,6 +485,9 @@ companies:
 - name: Netic
   ats: ashby
   slug: netic
+- name: NeueHealth
+  ats: greenhouse
+  slug: neuehealth
 - name: New Relic
   ats: greenhouse
   slug: newrelic
@@ -428,12 +506,18 @@ companies:
 - name: Nolla Health
   ats: ashby
   slug: nollahealth
+- name: North Point Technology
+  ats: greenhouse
+  slug: northpointtechnology
 - name: Noto
   ats: ashby
   slug: noto
 - name: numeric
   ats: ashby
   slug: numeric
+- name: NYC
+  ats: ashby
+  slug: norm
 - name: obviant
   ats: ashby
   slug: obviant
@@ -479,6 +563,12 @@ companies:
 - name: pangramlabs
   ats: ashby
   slug: pangramlabs
+- name: ParetoHealth
+  ats: greenhouse
+  slug: paretocaptiveservicesllc
+- name: PDI Technologies
+  ats: lever
+  slug: pditechnologies
 - name: People Data Labs
   ats: ashby
   slug: people-data-labs
@@ -530,6 +620,9 @@ companies:
 - name: Relativity Space
   ats: greenhouse
   slug: relativity
+- name: Renaissance Learning North America
+  ats: greenhouse
+  slug: renaissancelearning-nam
 - name: Rentana
   ats: ashby
   slug: rentana-io
@@ -581,9 +674,15 @@ companies:
 - name: smartsheet
   ats: greenhouse
   slug: smartsheet
+- name: Snorkel AI
+  ats: greenhouse
+  slug: snorkelai
 - name: Sony Interactive Entertainment
   ats: greenhouse
   slug: sonyinteractiveentertainmentglobal
+- name: SoundExchange, Inc.
+  ats: greenhouse
+  slug: soundexchangeinc
 - name: spear-ai
   ats: ashby
   slug: spear-ai
@@ -593,6 +692,9 @@ companies:
 - name: Sphinx Defense
   ats: greenhouse
   slug: sphinxdefense
+- name: Splitero
+  ats: greenhouse
+  slug: splitero
 - name: Spring Health
   ats: ashby
   slug: deaa6ad2-d184-436b-b69e-17f761da1d94
@@ -611,6 +713,12 @@ companies:
 - name: Syllo
   ats: greenhouse
   slug: syllo
+- name: Talkiatry
+  ats: ashby
+  slug: talkiatry
+- name: Tanium
+  ats: greenhouse
+  slug: tanium
 - name: taxo
   ats: ashby
   slug: taxo
@@ -629,6 +737,12 @@ companies:
 - name: terac
   ats: ashby
   slug: terac
+- name: The AI Education Project
+  ats: greenhouse
+  slug: aiedu
+- name: The Farmer's Dog
+  ats: greenhouse
+  slug: thefarmersdog
 - name: The New York Times
   ats: greenhouse
   slug: thenewyorktimes
@@ -653,6 +767,9 @@ companies:
 - name: UJET
   ats: greenhouse
   slug: ujet
+- name: vannevarlabs
+  ats: greenhouse
+  slug: vannevarlabs
 - name: Vast
   ats: greenhouse
   slug: vast
