@@ -9,11 +9,6 @@ companies:
 - name: Able
   ats: greenhouse
   slug: able
-- name: Accenture
-  ats: workday
-  slug: accenture
-  host: accenture.wd103.myworkdayjobs.com
-  board: AccentureCareers
 - name: Algolia
   ats: greenhouse
   slug: algolia
@@ -38,9 +33,6 @@ companies:
 - name: Civis Analytics
   ats: greenhouse
   slug: civisanalytics
-- name: Clara Lending
-  ats: greenhouse
-  slug: clara
 - name: Clipboard
   ats: ashby
   slug: clipboard
@@ -101,11 +93,6 @@ companies:
 - name: InfluxData
   ats: ashby
   slug: Influxdata
-- name: Inmar
-  ats: workday
-  slug: inmar
-  host: inmar.wd1.myworkdayjobs.com
-  board: inmarcareers
 - name: Knock.com
   ats: greenhouse
   slug: knock
@@ -115,6 +102,9 @@ companies:
 - name: Lob
   ats: greenhouse
   slug: lob
+- name: Mapbox
+  ats: ashby
+  slug: Mapbox
 - name: Mattermost
   ats: greenhouse
   slug: mattermost
@@ -136,11 +126,6 @@ companies:
 - name: Omada Health
   ats: greenhouse
   slug: omadahealth
-- name: OneMain Financial
-  ats: workday
-  slug: myhrhome
-  host: myhrhome.wd1.myworkdayjobs.com
-  board: OneMainCareers
 - name: Philo
   ats: ashby
   slug: philo
@@ -159,29 +144,9 @@ companies:
 - name: Repl.it
   ats: ashby
   slug: replit
-- name: ReviewTrackers
-  ats: workday
-  slug: pressganey
-  host: pressganey.wd1.myworkdayjobs.com
-  board: Careers
-- name: Rockerbox
-  ats: workday
-  slug: doubleverify
-  host: doubleverify.wd5.myworkdayjobs.com
-  board: DV_Careers
 - name: Seesaw
   ats: greenhouse
   slug: seesaw
-- name: Simply Business
-  ats: workday
-  slug: travelers
-  host: travelers.wd5.myworkdayjobs.com
-  board: SimplyBusinesssExternal
-- name: Slack
-  ats: workday
-  slug: salesforce
-  host: salesforce.wd12.myworkdayjobs.com
-  board: Slack
 - name: Smartly.io
   ats: greenhouse
   slug: smartlyio
@@ -191,19 +156,6 @@ companies:
 - name: Splice
   ats: greenhouse
   slug: splice
-- name: Spreedly
-  ats: lever
-  slug: spreedly
-- name: Springer Nature Digital
-  ats: workday
-  slug: springernature
-  host: springernature.wd3.myworkdayjobs.com
-  board: SpringerNatureCareers
-- name: Swisscom
-  ats: workday
-  slug: swisscom
-  host: swisscom.wd103.myworkdayjobs.com
-  board: SwisscomExternalCareers
 - name: Textio
   ats: greenhouse
   slug: textio
@@ -216,17 +168,9 @@ companies:
 - name: uberall
   ats: ashby
   slug: Uberall
-- name: UserTesting
-  ats: workday
-  slug: usertesting
-  host: usertesting.wd12.myworkdayjobs.com
-  board: UserTesting
 - name: VTEX
   ats: greenhouse
   slug: vtex
-- name: Wealthsimple
-  ats: ashby
-  slug: wealthsimple
 - name: Zapier
   ats: ashby
   slug: zapier
