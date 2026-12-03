@@ -60,9 +60,6 @@ companies:
 - name: Extend
   ats: greenhouse
   slug: extend
-- name: Fonoa
-  ats: ashby
-  slug: fonoa
 - name: Formidable Labs
   ats: greenhouse
   slug: nearform
@@ -159,18 +156,12 @@ companies:
 - name: Textio
   ats: greenhouse
   slug: textio
-- name: Tooploox
-  ats: ashby
-  slug: Tooploox
 - name: Top Hat
   ats: ashby
   slug: top-hat
 - name: uberall
   ats: ashby
   slug: Uberall
-- name: VTEX
-  ats: greenhouse
-  slug: vtex
 - name: Zapier
   ats: ashby
   slug: zapier
