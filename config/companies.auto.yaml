@@ -383,9 +383,6 @@ companies:
 - name: Kira
   ats: ashby
   slug: kira
-- name: Klaviyo Campus
-  ats: greenhouse
-  slug: klaviyocampus
 - name: KoBold Metals
   ats: greenhouse
   slug: koboldmetals
